@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.RSSCurrencyConverter" parent="Theme.Material3.Dark">
+        <item name="colorPrimary">@color/darkSecondaryColor</item>
+        <item name="android:windowBackground">@color/darkPrimaryColor</item>
+        <item name="android:textColor">@color/darkTextColor</item>
+    </style>
+</resources>
